@@ -1,0 +1,43 @@
+.partners {padding-block:clamp(68px,7vw,108px)}
+.partners + .today, .origin + .partners {position:relative}
+.partners + .today::before, .origin + .partners::before {
+  content:"";position:absolute;inset:0 var(--gutter) auto;
+  height:1px;background:#343436;
+}
+.partners h2 {margin:0 0 clamp(32px,4vw,64px)}
+.partners h2 span {color:#ff692c}
+.partners ul {
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:clamp(24px,3vw,48px);list-style:none;padding:0;margin:0;
+}
+.partners li h3 {margin:0;font:550 clamp(26px,2.35vw,38px)/1.15 var(--f-body);letter-spacing:-.04em}
+.partners li p {margin:10px 0 0;color:#b9b9bf;font-size:clamp(16px,1.3vw,20px);line-height:1.45}
+@media(max-width:800px){
+  .partners ul {grid-template-columns:1fr}
+  .partners li p {margin-top:6px}
+}
+.partners li{text-align:center}
+.partners .portrait {
+  position:relative;overflow:hidden;isolation:isolate;
+  width:100%;aspect-ratio:4/5;border-radius:clamp(16px,1.6vw,24px);
+  background:radial-gradient(circle,#484848,#171717);
+  margin:0 auto 26px;
+}
+.partners .portrait img {
+  position:absolute;filter:grayscale(1);max-width:none;height:auto;
+  width:100%;left:0;top:0;
+}
+.partners img[src$="durval-camera.webp"] {width:124%;left:-8%;top:-4.8%}
+.partners img[src$="renata-camisa-preta.png"] {width:136%;left:-21%;top:-7.5%}
+@media(max-width:800px){
+  .partners ul{gap:46px}
+
+  .partners .portrait{width:min(100%,340px);margin:0 auto 20px}
+}
+.partners .partner-link {
+  display:inline-flex;align-items:center;gap:6px;min-height:44px;
+  margin-top:4px;color:#f5f5f7;font-size:16px;font-weight:500;
+}
+.partner-link span {font-size:18px}
+.partner-link:hover span {color:#ff692c}
+.partner-link:focus-visible {outline:2px solid #ff692c;outline-offset:3px}

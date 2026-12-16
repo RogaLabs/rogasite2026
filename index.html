@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Roga Labs · Engenharia de software desde 2012</title>
   <meta name="description" content="Tecnologia para construir, escalar e evoluir negócios. Times especializados, desenvolvimento de software, Inteligência Artificial e consultoria técnica.">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://www.rogalabs.com/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Roga Labs">
-  <meta property="og:title" content="Roga Labs · Construímos software como se fosse nosso">
+  <meta property="og:title" content="Roga Labs · Cuidamos do seu produto da ideia à próxima versão">
   <meta property="og:description" content="Times sêniores, projetos de escopo fechado e consultoria de escalabilidade e segurança.">
   <meta property="og:url" content="https://www.rogalabs.com/">
   <meta property="og:image" content="https://www.rogalabs.com/assets/img/og-image.png">
@@ -20,10 +20,9 @@
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
+
+<link rel="stylesheet" href="lab.css">
 
   <script type="application/ld+json">
   {
@@ -45,6 +44,14 @@
     "sameAs": ["https://br.linkedin.com/company/roga-labs", "https://www.instagram.com/rogalabs"]
   }
   </script>
+<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="trials.css">
+<script src="film.js" defer></script>
+<link rel="stylesheet" href="services.css">
+<script src="morph.js" defer></script><link rel="stylesheet" href="projects.css">
+<link rel="stylesheet" href="contact.css">
+<script src="contact.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -52,15 +59,13 @@
   <!-- ========== HEADER ========== -->
   <header class="header" id="topo">
     <div class="container header__inner">
-      <a href="#topo" class="header__logo" aria-label="Roga Labs, início">
-        <img src="assets/img/logo-roga-branco.png" alt="Roga" width="96" height="40">
+      <a href="#top" class="header__logo" aria-label="Roga Labs, início">
+        <img src="assets/img/logo-roga-branco.svg" alt="Roga Labs">
       </a>
       <nav class="nav" id="nav" aria-label="Principal">
         <a href="quem-somos.html">Quem somos</a>
         <a href="#servicos">Serviços</a>
-        <a href="#ia">IA</a>
-        <a href="#cases">Clientes</a>
-        <a href="#insights">Blog</a>
+        <a href="#cases">Projetos</a>
         <a href="#contato" class="btn btn--primary btn--sm nav__cta">Fale com a gente</a>
       </nav>
       <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
@@ -71,269 +76,125 @@
 
   <main id="conteudo">
 
-    <!-- ========== 1. HERO ========== -->
-    <section class="hero">
-      <div class="hero__grid" aria-hidden="true"></div>
-      <canvas class="hero__canvas" aria-hidden="true"></canvas>
-      <div class="hero__spot" aria-hidden="true"></div>
-      <div class="container hero__inner hero__inner--center">
-        <div class="hero__copy">
-          <h1 class="hero__title hero__title--fx"><span class="w" style="--i:0">Tecnologia</span> <span class="w" style="--i:1">para</span> <span class="w" style="--i:2">construir,</span> <span class="w" style="--i:3">escalar</span> <em class="grad" style="--i:4">e evoluir negócios.</em></h1>
-          <p class="hero__lead reveal">Times especializados, desenvolvimento de software, Inteligência Artificial e consultoria técnica para transformar desafios de negócio em soluções que funcionam.</p>
-          <div class="hero__actions reveal">
-            <a href="#contato" class="btn btn--primary">Fale com um especialista <span class="arrow">→</span></a>
-            <a href="#servicos" class="btn btn--ghost">Conheça nossas soluções</a>
-          </div>
-          <ul class="hero__creds reveal"><li>+15 anos de experiência em tecnologia</li><li>Projetos nacionais e internacionais</li><li>Especialistas em desenvolvimento de software</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== CLIENTES (LOGOS) ========== -->
-    <!-- Logos oficiais: Wikimedia Commons (carregados direto de upload.wikimedia.org) e Central IT (salvo em assets/img/clientes).
-         Para produção, baixe os arquivos para assets/img/clientes/ e troque os src. -->
-    <section class="trust theme-light" aria-label="Clientes">
-      <p class="trust__label">Empresas que já confiaram na Roga</p>
-      <div class="marquee">
-        <ul class="marquee__track"><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/0/02/TIM_logo_%282016-present%29.svg" alt="TIM" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/9/99/Logo_de_Claro.svg" alt="Claro" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Vivo_%28Brazil%29_logo_%28black%29.svg" alt="Vivo" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Logotipo_da_XP_Investimentos.svg" alt="XP Investimentos" decoding="async"></li><li><img class="logo--dark" src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Gol_Linhas_A%C3%A9reas_Inteligentes_logo_%282015%2C_without_the_slogan%29.svg" alt="Gol Linhas Aéreas" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Clinique_logo.svg" alt="Clinique" decoding="async"></li><li><img class="" src="assets/img/clientes/central-it-cor.png" alt="Central IT" decoding="async"></li><li><img class="logo--small" src="https://upload.wikimedia.org/wikipedia/commons/f/fb/REMAX_logo.svg" alt="RE/MAX" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Mobil_logo.svg" alt="Mobil" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Logotipo_da_Vivara.svg" alt="Vivara" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/1/15/Banco_BV_Logo.svg" alt="Banco BV (Votorantim)" decoding="async"></li><li><img class="logo--ecopar" src="assets/img/clientes/ecopar.png" alt="Ecopar Engenharia" decoding="async"></li><li><img class="" src="assets/img/clientes/run2biz-cor.png" alt="Run2biz" decoding="async"></li><li><img class="logo--wide logo--ima" src="assets/img/clientes/ima-alagoas-cor.png" alt="IMA – Instituto do Meio Ambiente de Alagoas" decoding="async"></li></ul>
-        <ul class="marquee__track" aria-hidden="true"><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/0/02/TIM_logo_%282016-present%29.svg" aria-hidden="true" alt="" data-alt="TIM" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/9/99/Logo_de_Claro.svg" aria-hidden="true" alt="" data-alt="Claro" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Vivo_%28Brazil%29_logo_%28black%29.svg" aria-hidden="true" alt="" data-alt="Vivo" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Logotipo_da_XP_Investimentos.svg" aria-hidden="true" alt="" data-alt="XP Investimentos" decoding="async"></li><li><img class="logo--dark" src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Gol_Linhas_A%C3%A9reas_Inteligentes_logo_%282015%2C_without_the_slogan%29.svg" aria-hidden="true" alt="" data-alt="Gol Linhas Aéreas" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Clinique_logo.svg" aria-hidden="true" alt="" data-alt="Clinique" decoding="async"></li><li><img class="" src="assets/img/clientes/central-it-cor.png" aria-hidden="true" alt="" data-alt="Central IT" decoding="async"></li><li><img class="logo--small" src="https://upload.wikimedia.org/wikipedia/commons/f/fb/REMAX_logo.svg" aria-hidden="true" alt="" data-alt="RE/MAX" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Mobil_logo.svg" aria-hidden="true" alt="" data-alt="Mobil" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Logotipo_da_Vivara.svg" aria-hidden="true" alt="" data-alt="Vivara" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/1/15/Banco_BV_Logo.svg" aria-hidden="true" alt="" data-alt="Banco BV (Votorantim)" decoding="async"></li><li><img class="logo--ecopar" src="assets/img/clientes/ecopar.png" aria-hidden="true" alt="" data-alt="Ecopar Engenharia" decoding="async"></li><li><img class="" src="assets/img/clientes/run2biz-cor.png" aria-hidden="true" alt="" data-alt="Run2biz" decoding="async"></li><li><img class="logo--wide logo--ima" src="assets/img/clientes/ima-alagoas-cor.png" aria-hidden="true" alt="" data-alt="IMA – Instituto do Meio Ambiente de Alagoas" decoding="async"></li></ul>
-      </div>
-    </section>
-
-
-    <!-- ========== SERVIÇOS ========== -->
-    <section class="section services theme-light" id="servicos">
-      <div class="container">
-        <div class="section__head">
-          <p class="kicker reveal">Serviços</p>
-          <h2 class="h2 reveal">Como podemos trabalhar juntos</h2>
-        </div>
-        <div class="services__grid">
-          <article class="card service reveal">
-            <figure class="media service__img"><img src="assets/img/times-dedicados.jpg" alt="Time de desenvolvedores trabalhando em um escritório" loading="lazy"></figure>
-            <div class="service__body">
-              <h3>Times dedicados</h3>
-              <p class="service__tag">Gente sênior dentro do seu time.</p>
-              <ul class="checks">
-                <li>Squads completas ou profissionais avulsos</li>
-                <li>Onboarding rápido e reposição garantida</li>
-                <li>Gestão técnica da Roga por trás</li>
-              </ul>
-              <a href="#contato" data-assunto="Times dedicados" class="link">Montar meu time <span class="arrow">→</span></a>
-            </div>
-          </article>
-          <article class="card service reveal">
-            <figure class="media service__img"><img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=900&q=80&auto=format&fit=crop" alt="Pessoa desenhando wireframes de um aplicativo" loading="lazy"></figure>
-            <div class="service__body">
-              <h3>Projetos fechados</h3>
-              <p class="service__tag">Escopo, prazo e preço definidos.</p>
-              <ul class="checks">
-                <li>Apps, sistemas web, APIs e integrações</li>
-                <li>Discovery antes da primeira linha de código</li>
-                <li>Entregas validadas a cada etapa</li>
-              </ul>
-              <a href="#contato" data-assunto="Projeto de escopo fechado" class="link">Orçar meu projeto <span class="arrow">→</span></a>
-            </div>
-          </article>
-          <article class="card service reveal">
-            <figure class="media service__img"><img src="assets/img/consultoria.jpg" alt="Consultor de tecnologia em uma reunião por vídeo" loading="lazy"></figure>
-            <div class="service__body">
-              <h3>Consultoria</h3>
-              <p class="service__tag">Escalabilidade e segurança.</p>
-              <ul class="checks">
-                <li>Diagnóstico de arquitetura e custos de cloud</li>
-                <li>Revisão de segurança e LGPD</li>
-                <li>Plano de ação priorizado</li>
-              </ul>
-              <a href="#contato" data-assunto="Consultoria" class="link">Pedir diagnóstico <span class="arrow">→</span></a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== IA ========== -->
-    <section class="section ai theme-gray" id="ia">
-      <div class="container ai__inner">
-        <div>
-          <p class="kicker reveal">Inteligência artificial</p>
-          <h2 class="h2 reveal">IA no processo e no seu negócio.</h2>
-          <ul class="ai__list reveal">
-            <li><strong>IA com supervisão sênior</strong><span>A IA acelera a escrita, a revisão e os testes do código. Um profissional sênior acompanha cada etapa e aprova tudo antes de ir para produção.</span></li>
-            <li><strong>IA dentro do seu negócio</strong><span>Agentes, assistentes e automações conectados aos sistemas e aos dados que você já tem.</span></li>
-            <li><strong>Com segurança</strong><span>Dados protegidos, custos previsíveis e LGPD.</span></li>
-          </ul>
-          <a href="#contato" data-assunto="IA" class="btn btn--ghost reveal ai__cta">Ver onde a IA cabe no seu negócio <span class="arrow">→</span></a>
-        </div>
-        <div class="ai__visual reveal">
-          <figure class="media media--tall"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1000&q=80&auto=format&fit=crop" alt="Código em uma tela escura" loading="lazy"></figure>
-        <div class="term" aria-hidden="true">
-          <div class="term__bar"><i></i><i></i><i></i><span>deploy.log</span></div>
-          <pre><code><span class="c-mute">$</span> roga deploy --env=production
-<span class="c-ok">✓</span> code review     <span class="c-mute">humano + IA</span>
-<span class="c-ok">✓</span> testes          <span class="c-mute">1.248 passou</span>
-<span class="c-ok">✓</span> segurança       <span class="c-mute">0 vulnerabilidades</span>
-<span class="c-ok">✓</span> build           <span class="c-mute">42s</span>
-<span class="c-acc">→</span> no ar. <span class="cursor"></span></code></pre>
-        </div>
-        </div>
-      </div>
-    </section>
-
-
-
-    <!-- ========== CLIENTES ========== -->
-    <!-- Substitua por cases reais no formato: setor · desafio · o que fizemos · resultado (com número). -->
-    <section class="section cases theme-light" id="cases">
-      <div class="container">
-        <div class="section__head">
-          <p class="kicker reveal">Clientes</p>
-          <h2 class="h2 reveal">Alguns clientes que já passaram por aqui</h2>
-        </div>
-        <div class="cases__grid">
-          <article class="case reveal">
-            <figure class="media case__img"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=900&q=80&auto=format&fit=crop" alt="Smartphone com aplicativos" loading="lazy"></figure>
-            <p class="case__sector">Telecom</p>
-            <h3>Tim · Claro · Vivo</h3>
-            <p>Apps e sistemas para milhões de clientes.</p>
-          </article>
-          <article class="case reveal">
-            <figure class="media case__img"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=80&auto=format&fit=crop" alt="Painel com gráficos financeiros em um notebook" loading="lazy"></figure>
-            <p class="case__sector">Mercado financeiro</p>
-            <h3>XP · Banco Votorantim</h3>
-            <p>Software onde segurança não é opcional.</p>
-          </article>
-          <article class="case reveal">
-            <figure class="media case__img"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=900&q=80&auto=format&fit=crop" alt="Pessoa usando celular e notebook" loading="lazy"></figure>
-            <p class="case__sector">Varejo e beleza</p>
-            <h3>Clinique</h3>
-            <p>Experiência digital com acabamento de marca global.</p>
-          </article>
-          <article class="case reveal">
-            <figure class="media case__img"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80&auto=format&fit=crop" alt="Escritório moderno e amplo" loading="lazy"></figure>
-            <p class="case__sector">Mercado imobiliário</p>
-            <h3>RE/MAX Brasil</h3>
-            <p>Tecnologia para uma rede nacional de franquias.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== DEPOIMENTOS ==========
-         Ative quando tiver 2 ou 3 depoimentos reais (nome, cargo, empresa, foto).
-    <section class="section testimonials">
-      <div class="container">
-        <p class="kicker">Depoimentos</p>
-        <h2 class="h2">Quem trabalhou com a gente, conta</h2>
-        <figure class="quote">
-          <blockquote>“Texto do depoimento.”</blockquote>
-          <figcaption><strong>Nome</strong> · Cargo, Empresa</figcaption>
-        </figure>
-      </div>
-    </section>
-    -->
-
-    <!-- ========== BLOG ========== -->
-    <!-- Pautas sugeridas. Troque o href="#" pelo link de cada artigo quando publicar e remova o selo "Em breve". -->
-    <section class="section insights" id="insights">
-      <div class="container">
-        <div class="section__head">
-          <p class="kicker reveal">Blog</p>
-          <h2 class="h2 reveal">Escrevemos sobre o que acontece nos nossos projetos</h2>
-        </div>
-        <div class="insights__grid">
-          <a class="post reveal" href="#">
-            <figure class="media post__img"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80&auto=format&fit=crop" alt="" loading="lazy"></figure>
-            <span class="post__meta">Gestão <span class="badge badge--mute">Em breve</span></span>
-            <h3>Squad dedicado ou escopo fechado: como escolher</h3>
-          </a>
-          <a class="post reveal" href="#">
-            <figure class="media post__img"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80&auto=format&fit=crop" alt="" loading="lazy"></figure>
-            <span class="post__meta">IA <span class="badge badge--mute">Em breve</span></span>
-            <h3>O que a IA mudou de verdade no dia a dia do nosso time</h3>
-          </a>
-          <a class="post reveal" href="#">
-            <figure class="media post__img"><img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80&auto=format&fit=crop" alt="" loading="lazy"></figure>
-            <span class="post__meta">Escalabilidade <span class="badge badge--mute">Em breve</span></span>
-            <h3>5 sinais de que seu sistema não aguenta o próximo pico</h3>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== CARREIRAS ========== -->
-    <section class="section careers theme-light" id="carreiras">
-      <div class="container">
-        <div class="careers__inner reveal">
-          <div>
-            <p class="kicker">Carreiras</p>
-            <h2 class="h2">Quer trabalhar com a gente?</h2>
-          </div>
-          <a href="https://br.linkedin.com/company/roga-labs" target="_blank" rel="noopener" class="btn btn--primary">Ver vagas <span class="arrow">↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== 13. CTA FINAL / CONTATO ========== -->
-    <section class="section contact theme-gray" id="contato">
-      <div class="container contact__inner">
-        <div class="contact__copy">
-          <p class="kicker reveal">Contato</p>
-          <h2 class="display display--sm reveal">Conte o que você está tentando <span class="muted">construir.</span></h2>
-          <p class="section__lead reveal">Respondemos em até um dia útil.</p>
-          <a class="btn btn--ghost reveal" id="whatsapp-link" href="#" target="_blank" rel="noopener">Falar no WhatsApp <span class="arrow">↗</span></a>
-        </div>
-
-        <form class="form card reveal" id="contact-form" novalidate>
-          <div class="field">
-            <label for="f-nome">Nome</label>
-            <input id="f-nome" name="nome" type="text" autocomplete="name" required>
-          </div>
-          <div class="field-row">
-            <div class="field">
-              <label for="f-email">E-mail corporativo</label>
-              <input id="f-email" name="email" type="email" autocomplete="email" required>
-            </div>
-            <div class="field">
-              <label for="f-empresa">Empresa</label>
-              <input id="f-empresa" name="empresa" type="text" autocomplete="organization">
-            </div>
-          </div>
-          <fieldset class="field">
-            <legend>Como podemos ajudar?</legend>
-            <div class="chips">
-              <label><input type="radio" name="assunto" value="Times dedicados" checked><span>Times dedicados</span></label>
-              <label><input type="radio" name="assunto" value="Projeto de escopo fechado"><span>Projeto fechado</span></label>
-              <label><input type="radio" name="assunto" value="Consultoria"><span>Consultoria</span></label>
-              <label><input type="radio" name="assunto" value="IA"><span>IA</span></label>
-              <label><input type="radio" name="assunto" value="Outro"><span>Outro</span></label>
-            </div>
-          </fieldset>
-          <div class="field">
-            <label for="f-msg">Conte um pouco sobre o desafio</label>
-            <textarea id="f-msg" name="mensagem" rows="4" required></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary btn--block">Agendar conversa <span class="arrow">→</span></button>
-          <p class="form__status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-  </main>
+<section id="top" class="concept cinema home-film">
+<video muted loop playsinline preload="metadata" poster="assets/img/office.jpg" aria-hidden="true"><source src="assets/img/office.mp4" type="video/mp4"><source src="assets/img/office.webm" type="video/webm"></video>
+<div class="container hero-copy">
+  <h1>Tecnologia para construir, escalar e evoluir negócios<span>.</span></h1>
+  <p>Desenvolvemos soluções digitais sob medida, integramos inteligência artificial e conectamos especialistas ao seu time.</p>
+  <div class="hero-links"><a class="btn btn--primary" href="#contato">Vamos conversar ↗</a><a href="#cases">Conheça nossos projetos ↓</a></div>
+</div>
+<div class="container hero-base">
+  <ul aria-label="Roga Labs em números e atuação"><li>Desde <strong>2012</strong></li><li><strong>90+</strong> projetos entregues</li><li>Atuação nacional e internacional</li></ul>
+</div>
+</section>
+<section class="client-band" aria-label="Clientes da Roga Labs">
+<div class="marquee">
+<ul class="marquee__track">
+<li style="--w:85px"><img src="assets/img/clientes/gol.svg" alt="GOL"></li>
+<li style="--w:80px"><img src="assets/img/clientes/vivo.svg" alt="Vivo"></li>
+<li style="--w:118px"><img src="assets/img/clientes/remax.svg" alt="RE/MAX"></li>
+<li style="--w:122px"><img src="assets/img/clientes/vivara.svg" alt="Vivara"></li>
+<li style="--w:65px"><img src="assets/img/clientes/bv.svg" alt="Banco BV"></li>
+<li style="--w:105px"><img src="assets/img/clientes/tim.svg" alt="TIM"></li>
+<li style="--w:126px"><img src="assets/img/clientes/clinique.svg" alt="Clinique"></li>
+<li style="--w:63px"><img src="assets/img/clientes/claro.svg" alt="Claro"></li>
+<li style="--w:92px"><img src="assets/img/clientes/mobil.svg" alt="Mobil"></li>
+<li style="--w:54px"><img src="assets/img/clientes/xp.svg" alt="XP Investimentos"></li>
+<li style="--w:104px"><img src="assets/img/clientes/central-it-cor.png" alt="Central IT"></li>
+<li style="--w:92px"><img src="assets/img/clientes/ecopar.png" alt="Ecopar Engenharia"></li>
+<li style="--w:108px"><img src="assets/img/clientes/run2biz-cor.png" alt="run2biz"></li>
+<li style="--w:122px"><img src="assets/img/clientes/ima-alagoas-cor.png" alt="IMA Alagoas"></li>
+</ul>
+<ul class="marquee__track" aria-hidden="true">
+<li style="--w:85px"><img src="assets/img/clientes/gol.svg" alt=""></li>
+<li style="--w:80px"><img src="assets/img/clientes/vivo.svg" alt=""></li>
+<li style="--w:118px"><img src="assets/img/clientes/remax.svg" alt=""></li>
+<li style="--w:122px"><img src="assets/img/clientes/vivara.svg" alt=""></li>
+<li style="--w:65px"><img src="assets/img/clientes/bv.svg" alt=""></li>
+<li style="--w:105px"><img src="assets/img/clientes/tim.svg" alt=""></li>
+<li style="--w:126px"><img src="assets/img/clientes/clinique.svg" alt=""></li>
+<li style="--w:63px"><img src="assets/img/clientes/claro.svg" alt=""></li>
+<li style="--w:92px"><img src="assets/img/clientes/mobil.svg" alt=""></li>
+<li style="--w:54px"><img src="assets/img/clientes/xp.svg" alt=""></li>
+<li style="--w:104px"><img src="assets/img/clientes/central-it-cor.png" alt=""></li>
+<li style="--w:92px"><img src="assets/img/clientes/ecopar.png" alt=""></li>
+<li style="--w:108px"><img src="assets/img/clientes/run2biz-cor.png" alt=""></li>
+<li style="--w:122px"><img src="assets/img/clientes/ima-alagoas-cor.png" alt=""></li>
+</ul>
+</div>
+</section>
+<section class="chooser" id="servicos" aria-labelledby="services-heading">
+<div class="container">
+<small>Nossos serviços</small>
+<h2 id="services-heading">Tecnologia para cada etapa do seu negócio.</h2>
+<p class="services-lead">Da construção de novos produtos à evolução de sistemas existentes, reunimos estratégia, engenharia e inteligência artificial.</p>
+<div class="service-layout">
+<div class="sculpture"><canvas width="1200" height="1144" aria-hidden="true"></canvas></div>
+<div class="choices">
+<details name="service" data-scene="0" open>
+  <summary>Software sob medida</summary>
+  <p><strong>Seu produto, da ideia à escala.</strong>Desenvolvemos aplicativos, plataformas web, APIs e sistemas personalizados para os desafios do seu negócio.</p>
+  <a href="#contato" data-assunto="Projeto de escopo fechado">Explorar desenvolvimento <span aria-hidden="true">↗</span></a>
+</details>
+<details name="service" data-scene="1">
+  <summary>Times dedicados</summary>
+  <p><strong>Mais capacidade para o seu time.</strong>Integramos profissionais especializados ou equipes completas à sua operação, com acompanhamento técnico e flexibilidade para crescer.</p>
+  <a href="#contato" data-assunto="Times dedicados">Montar meu time <span aria-hidden="true">↗</span></a>
+</details>
+<details name="service" data-scene="2">
+  <summary>Inteligência artificial</summary>
+  <p><strong>IA aplicada à sua operação.</strong>Criamos agentes inteligentes, assistentes e automações conectados aos seus dados e sistemas para reduzir tarefas manuais e apoiar decisões.</p>
+  <a href="#contato" data-assunto="IA">Explorar soluções de IA <span aria-hidden="true">↗</span></a>
+</details>
+<details name="service" data-scene="3">
+  <summary>Consultoria tecnológica</summary>
+  <p><strong>Decisões técnicas com visão de negócio.</strong>Avaliamos arquitetura, infraestrutura, segurança e desempenho para identificar oportunidades de melhoria e preparar sua operação para crescer.</p>
+  <a href="#contato" data-assunto="Consultoria">Solicitar diagnóstico <span aria-hidden="true">↗</span></a>
+</details>
+</div></div></div></section>
+<section id="cases" class="spotlight" aria-labelledby="work-title">
+<div class="container">
+<small>Projetos selecionados</small>
+<div class="work-heading"><div><h2 id="work-title">O que construímos.</h2>
+<p>Conheça alguns dos aplicativos, plataformas e experiências digitais que desenvolvemos para empresas de diferentes setores.</p></div>
+<div class="case-arrows"><span aria-live="polite" class="counter">01 / 05</span>
+<button type="button" aria-label="Projeto anterior">←</button><button type="button" aria-label="Próximo projeto">→</button></div></div>
+<div class="feature-stage" role="region" tabindex="0" aria-roledescription="carrossel" aria-label="Projetos selecionados"></div>
+<div class="brand-rail" role="group" aria-label="Selecionar projeto"></div>
+<div class="all-link"><a class="btn btn--primary" href="projetos.html">Ver todos os projetos <span aria-hidden="true">↗</span></a></div>
+</div></section>
+<section id="voices" class="container chooser" hidden><small>DEPOIMENTOS</small><h2>Quem trabalhou com a Roga</h2></section>
+<dialog class="case-dialog" aria-labelledby="caseTitle">
+<button id="closeCase" type="button" aria-label="Fechar projeto">×</button>
+<div class="caseGrid"><div class="detail-art"><img alt=""></div>
+<article><small></small><h2 id="caseTitle"></h2><div class="case-tags"></div>
+<h3>Desafio</h3><p></p><h3>Entrega</h3><p></p>
+<a href="#contato">Conversar sobre meu projeto ↗</a></article></div></dialog>
+    <section id="contato" class="talk" aria-labelledby="talk-title">
+  <div class="container talk-copy">
+    <small>Vamos conversar</small>
+    <h2 id="talk-title">Grandes produtos<br> começam com uma conversa<span>.</span></h2>
+    <p>Tem um projeto em mente? Vamos descobrir juntos como a Roga pode ajudar.</p>
+    <div class="channels">
+      <a class="btn btn--primary" href="#contato">Iniciar um projeto ↗</a>
+      <a id="whatsapp-link" href="https://wa.me/5582998012222" target="_blank" rel="noopener">Falar pelo WhatsApp ↗</a>
+    </div>
+  </div>
+</section>
+</main>
 
   <!-- ========== 14. RODAPÉ ========== -->
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <img src="assets/img/logo-roga-branco.png" alt="Roga" width="96" height="40">
-        <p>Construímos software como se fosse nosso.</p>
+        <p lang="en">Ambition,<br>engineered<span>.</span></p>
+        <a class="footer-logo" href="#top" aria-label="Roga Labs, página inicial"><img src="assets/img/logo-roga-branco.svg" alt="Roga Labs"></a>
       </div>
       <nav class="footer__nav" aria-label="Rodapé">
         <a href="quem-somos.html">Quem somos</a>
         <a href="#servicos">Serviços</a>
-        <a href="#ia">IA</a>
-        <a href="#cases">Clientes</a>
-        <a href="#insights">Blog</a>
-        <a href="#carreiras">Carreiras</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="https://br.linkedin.com/company/roga-labs" target="_blank" rel="noopener">Carreiras ↗</a>
         <a href="politica-de-privacidade.html">Política de Privacidade</a>
       </nav>
       <nav class="footer__nav" aria-label="Redes">
@@ -341,6 +202,7 @@
         <a href="https://www.instagram.com/rogalabs" target="_blank" rel="noopener">Instagram ↗</a>
       </nav>
     </div>
+
     <div class="container footer__legal">
       <p>Roga Labs Desenvolvimento de Software Ltda · CNPJ 09.397.251/0001-26</p>
       <p>Rua José Maia Gomes, 258 · Jatiúca, Maceió/AL</p>
@@ -349,5 +211,6 @@
   </footer>
 
   <script src="assets/js/main.js" defer></script>
-</body>
+
+<script src="assets/js/projects.js"></script></body>
 </html>

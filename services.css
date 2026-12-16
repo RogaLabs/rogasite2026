@@ -1,0 +1,11 @@
+#servicos .sculpture{min-width:0}
+#servicos canvas{display:block;width:100%;height:auto}
+@media(max-width:900px){
+ #servicos .sculpture{max-width:min(320px,36svh);margin-bottom:22px}
+ #servicos details{padding-block:19px}
+}
+#services-heading{max-width:21ch;margin:20px 0;text-wrap:balance}
+#servicos .services-lead{max-width:66ch;margin:0 0 clamp(28px,4vw,56px);text-wrap:pretty}
+#servicos .choices strong{display:block;color:var(--text);font-weight:500;margin-bottom:8px}
+#servicos summary{line-height:1.2}
+#servicos{background:#1c1c1e;--line:#424245}

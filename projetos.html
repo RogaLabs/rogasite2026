@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetos de software e design · Roga Labs</title>
+<meta name="description" content="Explore os projetos de aplicativos, plataformas web e design de produto da Roga Labs.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/styles.css"><link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="projects.css">
+<link rel="stylesheet" href="contact.css">
+<script src="contact.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Roga Labs, início">
+        <img src="assets/img/logo-roga-branco.svg" alt="Roga Labs">
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="quem-somos.html">Quem somos</a>
+        <a href="index.html#servicos">Serviços</a>
+        <a aria-current="page" href="projetos.html">Projetos</a>
+        <a href="index.html#contato" class="btn btn--primary btn--sm nav__cta">Fale com a gente</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container catalog">
+<a class="back-home" href="index.html#cases">← Voltar aos destaques</a>
+<h1>Todos os projetos.</h1>
+<div class="filter-bar"><div class="case-filters" role="group" aria-label="Filtrar por especialidade">
+<button data-filter="all" aria-pressed="true">Todos</button>
+<button data-filter="app" aria-pressed="false">Aplicativos</button>
+<button data-filter="web" aria-pressed="false">Plataformas web</button>
+<button data-filter="design" aria-pressed="false">Design de produto</button>
+</div><span role="status" class="case-count"></span></div>
+<div class="case-list"></div>
+<div class="all-link"><a class="btn btn--primary" href="index.html#contato">Fale com a gente ↗</a></div>
+<dialog class="case-dialog" aria-labelledby="caseTitle">
+<button id="closeCase" type="button" aria-label="Fechar projeto">×</button>
+<div class="caseGrid"><div class="detail-art"><img alt=""></div>
+<article><small></small><h2 id="caseTitle"></h2><div class="case-tags"></div>
+<h3>Desafio</h3><p></p><h3>Entrega</h3><p></p>
+<a href="index.html#contato">Conversar sobre meu projeto ↗</a></article></div></dialog></main><footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p lang="en">Ambition,<br>engineered<span>.</span></p>
+        <a class="footer-logo" href="index.html" aria-label="Roga Labs, página inicial"><img src="assets/img/logo-roga-branco.svg" alt="Roga Labs"></a>
+      </div>
+      <nav class="footer__nav" aria-label="Rodapé">
+        <a href="quem-somos.html">Quem somos</a>
+        <a href="index.html#servicos">Serviços</a>
+        <a aria-current="page" href="projetos.html">Projetos</a>
+        <a href="https://br.linkedin.com/company/roga-labs" target="_blank" rel="noopener">Carreiras ↗</a>
+        <a href="politica-de-privacidade.html">Política de Privacidade</a>
+      </nav>
+      <nav class="footer__nav" aria-label="Redes">
+        <a href="https://br.linkedin.com/company/roga-labs" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.instagram.com/rogalabs" target="_blank" rel="noopener">Instagram ↗</a>
+      </nav>
+    </div>
+
+    <div class="container footer__legal">
+      <p>Roga Labs Desenvolvimento de Software Ltda · CNPJ 09.397.251/0001-26</p>
+      <p>Rua José Maia Gomes, 258 · Jatiúca, Maceió/AL</p>
+      <p>© <span id="ano">2026</span> Roga Labs</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script><script src="assets/js/projects.js" defer></script></body></html>

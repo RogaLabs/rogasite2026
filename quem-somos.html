@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Quem somos · Roga Labs</title>
-  <meta name="description" content="Conheça a Roga Labs: desde 2012 transformando desafios em software que sustenta e acelera empresas, no Brasil e no exterior.">
-  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Conheça a Roga Labs, nossa equipe e a trajetória que começou em 2012 com aplicativos e hoje reúne design, engenharia de software e inteligência artificial.">
+  <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://www.rogalabs.com/quem-somos.html">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Roga Labs">
   <meta property="og:title" content="Quem somos · Roga Labs">
-  <meta property="og:description" content="Times sêniores, projetos de escopo fechado e consultoria de escalabilidade e segurança.">
+  <meta property="og:description" content="Conheça a Roga Labs, nossa equipe e a trajetória que começou em 2012 com aplicativos e hoje reúne design, engenharia de software e inteligência artificial.">
   <meta property="og:url" content="https://www.rogalabs.com/quem-somos.html">
   <meta property="og:image" content="https://www.rogalabs.com/assets/img/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -20,9 +20,6 @@
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
 
   <script type="application/ld+json">
@@ -45,6 +42,13 @@
     "sameAs": ["https://br.linkedin.com/company/roga-labs", "https://www.instagram.com/rogalabs"]
   }
   </script>
+<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="contact.css">
+<script src="contact.js" defer></script>
+<link rel="stylesheet" href="trajetoria.css">
+<script src="trajetoria.js" defer></script>
+  <link rel="stylesheet" href="socios.css">
 </head>
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -58,9 +62,7 @@
       <nav class="nav" id="nav" aria-label="Principal">
         <a href="quem-somos.html" aria-current="page">Quem somos</a>
         <a href="index.html#servicos">Serviços</a>
-        <a href="index.html#ia">IA</a>
-        <a href="index.html#cases">Clientes</a>
-        <a href="index.html#insights">Blog</a>
+        <a href="projetos.html">Projetos</a>
         <a href="index.html#contato" class="btn btn--primary btn--sm nav__cta">Fale com a gente</a>
       </nav>
       <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
@@ -69,149 +71,98 @@
     </div>
   </header>
 
-  <main id="conteudo">
-
-    <!-- ========== TOPO DA PÁGINA ========== -->
-    <section class="page-hero">
-      <div class="hero__grid" aria-hidden="true"></div>
-      <div class="container page-hero__inner">
-        <p class="kicker reveal">Quem somos</p>
-        <h1 class="page-hero__title reveal">Construir, escalar e evoluir.</h1>
-        <p class="hero__lead reveal">Desde 2012, a Roga Labs transforma desafios em software que sustenta e acelera empresas de diferentes segmentos, no Brasil e no exterior.</p>
-        <p class="page-hero__sub reveal">Desenvolvemos aplicativos, sistemas e soluções com Inteligência Artificial, montamos squads dedicados e apoiamos empresas que precisam escalar com segurança. Somos apaixonados por tecnologia e inovação, e é isso que nos move em cada projeto.</p>
-      </div>
-    </section>
-
-    <!-- ========== LINHA DO TEMPO ========== -->
-    <section class="section theme-light timeline" aria-labelledby="tl-title">
-      <div class="container">
-        <div class="timeline__head">
-          <div>
-            <p class="kicker reveal">História</p>
-            <h2 class="h2 reveal" id="tl-title">Nossa trajetória</h2>
-          </div>
-          <div class="timeline__nav reveal">
-            <button type="button" class="tl-btn" data-dir="-1" aria-label="Voltar">←</button>
-            <button type="button" class="tl-btn" data-dir="1" aria-label="Avançar">→</button>
-          </div>
-        </div>
-      </div>
-      <div class="timeline__viewport" tabindex="0" aria-label="Linha do tempo da Roga Labs">
-        <ol class="timeline__track">
-          <li class="tl__item">
-            <span class="tl__year">2012</span>
-            <span class="tl__dot" aria-hidden="true"></span>
-            <h3>O começo</h3>
-            <p>Nasce a Roga Labs, desenvolvendo aplicativos mobile e transformando ideias em produtos digitais de qualidade.</p>
-          </li>
-          <li class="tl__item">
-            <span class="tl__year">2013</span>
-            <span class="tl__dot" aria-hidden="true"></span>
-            <h3>Vitrine global</h3>
-            <p>Expusemos no TechCrunch Disrupt, em São Francisco, um dos maiores eventos de startups e tecnologia do mundo.</p>
-          </li>
-          <li class="tl__item">
-            <span class="tl__year">2014</span>
-            <span class="tl__dot" aria-hidden="true"></span>
-            <h3>Grandes operadoras</h3>
-            <p>Primeiros projetos de apps e sistemas para grandes operadoras de telecom.</p>
-          </li>
-          <li class="tl__item">
-            <span class="tl__year">2015</span>
-            <span class="tl__dot" aria-hidden="true"></span>
-            <h3>Squads dedicados</h3>
-            <p>Começamos a montar squads dedicados que se integram à operação dos clientes e aceleram as entregas desde o primeiro dia.</p>
-          </li>
-          <li class="tl__item">
-            <span class="tl__year">2017</span>
-            <span class="tl__dot" aria-hidden="true"></span>
-            <h3>Além das fronteiras</h3>
-            <p>Primeiro projeto internacional, levando nossa engenharia para clientes fora do Brasil.</p>
-          </li>
-          <li class="tl__item">
-            <span class="tl__year">2018</span>
-            <span class="tl__dot" aria-hidden="true"></span>
-            <h3>Novo escritório</h3>
-            <p>Inauguramos um novo espaço, pensado para aproximar clientes e profissionais e sustentar o crescimento da Roga.</p>
-          </li>
-          <li class="tl__item">
-            <span class="tl__year">2022</span>
-            <span class="tl__dot" aria-hidden="true"></span>
-            <h3>Roga DX</h3>
-            <p>Primeira edição do Roga DX, nossa conferência de tecnologia, criada para conectar desenvolvedores, empresas e ideias.</p>
-          </li>
-          <li class="tl__item tl__item--now">
-            <span class="tl__year">2026</span>
-            <span class="tl__dot" aria-hidden="true"></span>
-            <h3>Uma nova Roga</h3>
-            <p>Novo posicionamento, IA no processo e no negócio dos clientes, e o mesmo compromisso com software feito para durar.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ========== NÚMEROS ========== -->
-    <section class="stats stats--trio" aria-label="Números">
-      <div class="container stats__grid">
-        <div class="stat reveal"><strong>2012</strong><span>no mercado desde</span></div>
-        <div class="stat reveal"><strong>80+</strong><span>projetos entregues</span></div>
-        <div class="stat reveal"><strong>13+</strong><span>grandes marcas atendidas</span></div>
-      </div>
-    </section>
-
-    <!-- ========== CLIENTES ========== -->
-    <section class="trust theme-light" aria-label="Clientes">
-      <p class="trust__label">Marcas que já confiaram na Roga</p>
-      <div class="marquee">
-        <ul class="marquee__track"><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/0/02/TIM_logo_%282016-present%29.svg" alt="TIM" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/9/99/Logo_de_Claro.svg" alt="Claro" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Vivo_%28Brazil%29_logo_%28black%29.svg" alt="Vivo" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Logotipo_da_XP_Investimentos.svg" alt="XP Investimentos" decoding="async"></li><li><img class="logo--dark" src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Gol_Linhas_A%C3%A9reas_Inteligentes_logo_%282015%2C_without_the_slogan%29.svg" alt="Gol Linhas Aéreas" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Clinique_logo.svg" alt="Clinique" decoding="async"></li><li><img class="" src="assets/img/clientes/central-it-cor.png" alt="Central IT" decoding="async"></li><li><img class="logo--small" src="https://upload.wikimedia.org/wikipedia/commons/f/fb/REMAX_logo.svg" alt="RE/MAX" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Mobil_logo.svg" alt="Mobil" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Logotipo_da_Vivara.svg" alt="Vivara" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/1/15/Banco_BV_Logo.svg" alt="Banco BV (Votorantim)" decoding="async"></li><li><img class="logo--ecopar" src="assets/img/clientes/ecopar.png" alt="Ecopar Engenharia" decoding="async"></li><li><img class="" src="assets/img/clientes/run2biz-cor.png" alt="Run2biz" decoding="async"></li><li><img class="logo--wide logo--ima" src="assets/img/clientes/ima-alagoas-cor.png" alt="IMA – Instituto do Meio Ambiente de Alagoas" decoding="async"></li></ul>
-        <ul class="marquee__track" aria-hidden="true"><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/0/02/TIM_logo_%282016-present%29.svg" aria-hidden="true" alt="" data-alt="TIM" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/9/99/Logo_de_Claro.svg" aria-hidden="true" alt="" data-alt="Claro" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Vivo_%28Brazil%29_logo_%28black%29.svg" aria-hidden="true" alt="" data-alt="Vivo" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Logotipo_da_XP_Investimentos.svg" aria-hidden="true" alt="" data-alt="XP Investimentos" decoding="async"></li><li><img class="logo--dark" src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Gol_Linhas_A%C3%A9reas_Inteligentes_logo_%282015%2C_without_the_slogan%29.svg" aria-hidden="true" alt="" data-alt="Gol Linhas Aéreas" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Clinique_logo.svg" aria-hidden="true" alt="" data-alt="Clinique" decoding="async"></li><li><img class="" src="assets/img/clientes/central-it-cor.png" aria-hidden="true" alt="" data-alt="Central IT" decoding="async"></li><li><img class="logo--small" src="https://upload.wikimedia.org/wikipedia/commons/f/fb/REMAX_logo.svg" aria-hidden="true" alt="" data-alt="RE/MAX" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Mobil_logo.svg" aria-hidden="true" alt="" data-alt="Mobil" decoding="async"></li><li><img class="" src="https://upload.wikimedia.org/wikipedia/commons/1/13/Logotipo_da_Vivara.svg" aria-hidden="true" alt="" data-alt="Vivara" decoding="async"></li><li><img class="logo--tall" src="https://upload.wikimedia.org/wikipedia/commons/1/15/Banco_BV_Logo.svg" aria-hidden="true" alt="" data-alt="Banco BV (Votorantim)" decoding="async"></li><li><img class="logo--ecopar" src="assets/img/clientes/ecopar.png" aria-hidden="true" alt="" data-alt="Ecopar Engenharia" decoding="async"></li><li><img class="" src="assets/img/clientes/run2biz-cor.png" aria-hidden="true" alt="" data-alt="Run2biz" decoding="async"></li><li><img class="logo--wide logo--ima" src="assets/img/clientes/ima-alagoas-cor.png" aria-hidden="true" alt="" data-alt="IMA – Instituto do Meio Ambiente de Alagoas" decoding="async"></li></ul>
-      </div>
-    </section>
-
-    <!-- ========== PROPÓSITO, MISSÃO, VISÃO E VALORES ========== -->
-    <!-- Textos provisórios: ainda não há versão oficial. -->
-    <section class="section theme-gray mvv">
-      <div class="container">
-        <div class="section__head">
-          <p class="kicker reveal">O que nos move</p>
-          <h2 class="h2 reveal">Propósito, missão, visão e valores</h2>
-        </div>
-        <div class="mvv__grid">
-          <div class="mvv__item reveal"><span class="mvv__label">Propósito</span><p>Fazer da tecnologia uma vantagem real para o negócio dos nossos clientes.</p></div>
-          <div class="mvv__item reveal"><span class="mvv__label">Missão</span><p>Transformar desafios de negócio em soluções que geram valor para o cliente por meio da tecnologia.</p></div>
-          <div class="mvv__item reveal"><span class="mvv__label">Visão</span><p>Ser referência no desenvolvimento de soluções tecnológicas que geram valor, no Brasil e no exterior.</p></div>
-          <div class="mvv__item reveal"><span class="mvv__label">Valores</span><p>Valor para o cliente, excelência técnica, transparência, visão de produto e evolução contínua.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== CTA ========== -->
-    <section class="section cta-band">
-      <div class="container cta-band__inner reveal">
-        <h2 class="h2">Tem um projeto em mente? Vamos conversar.</h2>
-        <div class="cta-band__actions">
-          <a href="index.html#contato" class="btn btn--primary">Fale com um especialista <span class="arrow">→</span></a>
-          <a href="https://br.linkedin.com/company/roga-labs" target="_blank" rel="noopener" class="btn btn--ghost">Trabalhe com a gente <span class="arrow">↗</span></a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ========== 14. RODAPÉ ========== -->
-  <footer class="footer">
+<main id="conteudo" class="journey-page">
+<section class="container first-story">
+<div>
+<h1>Somos uma empresa de tecnologia e inovação<span>.</span></h1>
+<p>Combinamos estratégia, design, engenharia de software e engenharia de IA para transformar ideias em produtos digitais.</p>
+<a href="#historia">Conheça nossa história ↓</a></div>
+<svg class="outline-mark" aria-hidden="true" viewBox="0 0 300 300" fill="none" stroke-width="9">
+  <defs>
+    <linearGradient id="silver-line" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="280" y2="250">
+      <stop stop-color="#88898d"/><stop offset=".36" stop-color="#e1e1e3"/>
+      <stop offset=".73" stop-color="#99999e"/><stop offset="1" stop-color="#cacacd"/>
+    </linearGradient>
+  </defs>
+  <g class="ink-frame"><path pathLength="1" d="M149.5 295.5H295.5V4.5H149.5"/><path pathLength="1" d="M150.5 295.5H4.5V4.5H150.5"/></g>
+  <g class="ink-letters" stroke-linecap="round" stroke-linejoin="round">
+    <path pathLength="1" d="M58.5 141V60A16.5 16.5 0 0 1 75 43.5H125A16.5 16.5 0 0 1 141.5 60V92A16.5 16.5 0 0 1 125 108.5H102L141.5 141"/>
+    <path pathLength="1" d="M225 141H175A16.5 16.5 0 0 1 158.5 124.5V60A16.5 16.5 0 0 1 175 43.5H225A16.5 16.5 0 0 1 241.5 60V124.5A16.5 16.5 0 0 1 225 141"/>
+    <path pathLength="1" d="M76.5 256.5H75A16.5 16.5 0 0 1 58.5 240V176A16.5 16.5 0 0 1 75 159.5H142.5"/>
+    <path pathLength="1" d="M93 208H125A16.5 16.5 0 0 1 141.5 224.5V256.5"/>
+    <path pathLength="1" d="M157 256.5V176A16.5 16.5 0 0 1 173.5 159.5H225A16.5 16.5 0 0 1 241.5 176V256.5"/>
+  </g>
+  <circle cx="199.5" cy="243.5" r="7.7" fill="#fff"/>
+</svg>
+</section>
+<section id="historia" class="chronicle" aria-labelledby="title-history">
+<div class="container">
+<div class="chapter-head"><h2 id="title-history">Nossa história<span>.</span></h2>
+<div><button aria-label="Ano anterior">←</button><button aria-label="Próximo ano">→</button></div></div>
+<div class="year-select" role="group" aria-label="Escolha um marco da história da Roga"></div>
+<div class="chapters" aria-live="polite">
+<article id="marco-2012">
+<div><time datetime="2012">2012</time><h3>Os primeiros aplicativos</h3><p>Fundamos a Roga Labs em Maceió. Começamos criando aplicativos para celular, do desenho das telas ao desenvolvimento.</p></div>
+<svg viewBox="0 0 540 360" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-13 218 178)"><rect x="148" y="51" width="142" height="262" rx="24"/><rect x="158" y="84" width="122" height="183" rx="3"/><path d="M206 69h26"/><circle cx="219" cy="289" r="11"/></g><g transform="rotate(10 308 180)"><rect x="239" y="36" width="152" height="284" rx="25" fill="#111"/><rect x="249" y="46" width="132" height="264" rx="18"/><path d="M295 59h40M293 298h44"/><path d="M297 153l-26 24 26 24m36-48 26 24-26 24m-11-58-15 68" class="hot"/></g></svg>
+</article>
+<article id="marco-2013">
+<div><time datetime="2013">2013</time><h3>A Roga em São Francisco</h3><p>Apresentamos nosso trabalho no TechCrunch Disrupt, evento que reúne startups, investidores e profissionais de tecnologia.</p></div>
+<svg viewBox="0 0 540 360" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M28 248H512M28 257H512M134 291V75H145V291M395 291V75H406V291M40 228Q106 180 134 87M145 87Q270 314 395 87M406 87Q440 184 500 228"/><path d="M10 303q20-10 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0" opacity=".45"/><path d="M155 248V104.4" opacity=".6"/><path d="M165 248V120.4" opacity=".6"/><path d="M175 248V134.9" opacity=".6"/><path d="M185 248V148.0" opacity=".6"/><path d="M195 248V159.6" opacity=".6"/><path d="M205 248V169.8" opacity=".6"/><path d="M215 248V178.5" opacity=".6"/><path d="M225 248V185.8" opacity=".6"/><path d="M235 248V191.6" opacity=".6"/><path d="M245 248V196.0" opacity=".6"/><path d="M255 248V198.9" opacity=".6"/><path d="M265 248V200.3" opacity=".6"/><path d="M275 248V200.3" opacity=".6"/><path d="M285 248V198.9" opacity=".6"/><path d="M295 248V196.0" opacity=".6"/><path d="M305 248V191.6" opacity=".6"/><path d="M315 248V185.8" opacity=".6"/><path d="M325 248V178.5" opacity=".6"/><path d="M335 248V169.8" opacity=".6"/><path d="M345 248V159.6" opacity=".6"/><path d="M355 248V148.0" opacity=".6"/><path d="M365 248V134.9" opacity=".6"/><path d="M375 248V120.4" opacity=".6"/><path d="M385 248V104.4" opacity=".6"/><circle class="hot" cx="324" cy="94" r="37"/></svg>
+</article>
+<article id="marco-2014">
+<div><time datetime="2014">2014</time><h3>Os primeiros projetos em telecom</h3><p>Começamos a desenvolver aplicativos e sistemas para grandes operadoras de telefonia.</p></div>
+<svg viewBox="0 0 540 360" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M214 309L270 131L326 309M239 230H301M226 271H314M239 230L314 271H226L301 230"/><circle cx="270" cy="131" r="8" class="hot"/><path d="M245 106q-25 25 0 50M295 106q25 25 0 50" opacity="0.84375"/><path d="M222 83q-48 48 0 96M318 83q48 48 0 96" opacity="0.7"/><path d="M199 60q-71 71 0 142M341 60q71 71 0 142" opacity="0.55625"/><path d="M176 37q-94 94 0 188M364 37q94 94 0 188" opacity="0.4125"/><path d="M153 14q-117 117 0 234M387 14q117 117 0 234" opacity="0.26875000000000004"/></svg>
+</article>
+<article id="marco-2015">
+<div><time datetime="2015">2015</time><h3>Times dedicados</h3><p>Passamos a integrar nossos profissionais às equipes dos clientes, compartilhando as decisões técnicas e o dia a dia dos projetos.</p></div>
+<svg viewBox="0 0 540 360" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(134 179)"><circle r="51" fill="#101010"/><circle cy="-10" r="13"/><path d="M-25 24Q-24 5 0 5T25 24"/></g><g transform="translate(406 179)"><circle r="51" fill="#101010"/><circle cy="-10" r="13"/><path d="M-25 24Q-24 5 0 5T25 24"/></g><g transform="translate(270 79)"><circle r="51" fill="#101010"/><circle cy="-10" r="13"/><path d="M-25 24Q-24 5 0 5T25 24"/></g><g transform="translate(270 279)"><circle r="51" fill="#101010"/><circle cy="-10" r="13"/><path d="M-25 24Q-24 5 0 5T25 24"/></g><path d="M185 179H355M270 130V228" opacity=".55"/><circle cx="270" cy="179" r="12" class="hot" fill="#111"/></svg>
+</article>
+<article id="marco-2017">
+<div><time datetime="2017">2017</time><h3>O primeiro projeto internacional</h3><p>Entregamos nosso primeiro projeto para um cliente fora do Brasil. Foi o início da atuação internacional da Roga.</p></div>
+<svg viewBox="0 0 540 360" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><g transform="rotate(-18 270 180)"><circle cx="270" cy="180" r="137"/><ellipse cx="270" cy="180" rx="38" ry="137" opacity=".58"/><ellipse cx="270" cy="180" rx="76" ry="137" opacity=".58"/><ellipse cx="270" cy="180" rx="108" ry="137" opacity=".58"/><ellipse cx="270" cy="180" rx="130" ry="137" opacity=".58"/><path d="M182.0 75H358.0" opacity=".5"/><path d="M152.23328144165686 110H387.76671855834314" opacity=".5"/><path d="M137.5462344816124 145H402.4537655183876" opacity=".5"/><path d="M133.0 180H407.0" opacity=".5"/><path d="M137.5462344816124 215H402.4537655183876" opacity=".5"/><path d="M152.23328144165686 250H387.76671855834314" opacity=".5"/><path d="M182.0 285H358.0" opacity=".5"/></g><ellipse cx="270" cy="180" rx="218" ry="52" transform="rotate(-24 270 180)" class="hot"/></svg>
+</article>
+<article id="marco-2018">
+<div><time datetime="2018">2018</time><h3>Um novo escritório</h3><p>Com a equipe crescendo, abrimos um espaço para trabalhar juntos e receber nossos clientes.</p></div>
+<svg viewBox="0 0 540 360" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M89 132L253 49L451 142V247L286 329L89 235ZM89 132L286 222L451 142M286 222V329M253 49V152L89 235M253 152L451 247"/><path d="M175 92V192M345 93V194M398 119V220M89 184L253 101L451 194" opacity=".5"/><path class="hot" d="M169 222L277 170L371 215L262 269ZM169 222V249M371 215V242M262 269V295"/></svg>
+</article>
+<article id="marco-2022">
+<div><time datetime="2022">2022</time><h3>Estreia do Roga DX</h3><p>Criamos nossa conferência de tecnologia para reunir desenvolvedores e empresas em torno das experiências de quem constrói software.</p></div>
+<svg viewBox="0 0 540 360" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="66" y="72" width="330" height="177" rx="14" opacity="0.17"/><rect x="72" y="75" width="330" height="177" rx="14" opacity="0.228"/><rect x="78" y="78" width="330" height="177" rx="14" opacity="0.28600000000000003"/><rect x="84" y="81" width="330" height="177" rx="14" opacity="0.34400000000000003"/><rect x="90" y="84" width="330" height="177" rx="14" opacity="0.402"/><rect x="96" y="87" width="330" height="177" rx="14" opacity="0.4600000000000001"/><rect x="102" y="90" width="330" height="177" rx="14" opacity="0.518"/><rect x="108" y="93" width="330" height="177" rx="14" opacity="0.5760000000000001"/><rect x="114" y="96" width="330" height="177" rx="14" opacity="0.634"/><rect x="120" y="99" width="330" height="177" rx="14" opacity="0.6920000000000001"/><rect x="126" y="102" width="330" height="177" rx="14" opacity="0.7500000000000001"/><rect x="132" y="105" width="330" height="177" rx="14" opacity="0.808"/><rect x="138" y="108" width="330" height="177" rx="14" opacity="0.8660000000000001"/><text x="303" y="216" text-anchor="middle" fill="white" stroke="none" style="font:bold 66px Arial;letter-spacing:-4px">Roga DX<tspan fill="#ff692c">.</tspan></text></svg>
+</article>
+<article id="marco-2026">
+<div><time datetime="2026">2026</time><h3>IA no trabalho de todos os dias</h3><p>Hoje usamos inteligência artificial para revisar e testar código. Também desenvolvemos assistentes e automações para as equipes dos nossos clientes.</p></div>
+<svg viewBox="0 0 540 360" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(0 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(15 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(30 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(45 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(60 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(75 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(90 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(105 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(120 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(135 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(150 270 180)" opacity=".58"/><ellipse cx="270" cy="180" rx="151" ry="67" transform="rotate(165 270 180)" opacity=".58"/><path class="hot" d="M270 144Q270 180 306 180Q270 180 270 216Q270 180 234 180Q270 180 270 144Z"/></svg>
+</article>
+</div></div></section>
+<section class="container partners" aria-labelledby="socios">
+  <h2 id="socios">Time<span>.</span></h2>
+  <ul>
+    <li><div class="portrait"><img src="assets/img/rafael-gaia.webp" alt="" loading="lazy"></div><h3>Rafael Gaia</h3><p>CEO e fundador</p>
+      <a class="partner-link" href="https://www.linkedin.com/in/rafaelgaia/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Rafael Gaia (abre em nova aba)">LinkedIn <span aria-hidden="true">↗</span></a>
+    </li>
+    <li><div class="portrait"><img src="assets/img/durval-camera.webp" alt="" loading="lazy"></div><h3>Durval Pereira</h3><p>CTO</p>
+      <a class="partner-link" href="https://www.linkedin.com/in/durvalpereira/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Durval Pereira (abre em nova aba)">LinkedIn <span aria-hidden="true">↗</span></a>
+    </li>
+    <li><div class="portrait"><img src="assets/img/renata-camisa-preta.png" alt="" loading="lazy"></div><h3>Renata Barreto</h3><p>COO</p>
+      <a class="partner-link" href="https://www.linkedin.com/in/renata-barreto/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Renata Barreto (abre em nova aba)">LinkedIn <span aria-hidden="true">↗</span></a>
+    </li>
+  </ul>
+</section>
+<section class="container today">
+<div><small>A Roga hoje</small><h2>90+ projetos<br>entregues<span>.</span></h2></div>
+<div><p>Com nossos clientes, definimos o que construir, testamos com quem vai usar e acompanhamos o produto depois do lançamento.</p>
+<div class="act"><a class="btn btn--primary" href="index.html#contato">Vamos conversar ↗</a><a href="projetos.html">Ver projetos →</a></div></div>
+</section></main>  <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <img src="assets/img/logo-roga-branco.png" alt="Roga" width="96" height="40">
-        <p>Construímos software como se fosse nosso.</p>
+        <p lang="en">Ambition,<br>engineered<span>.</span></p>
+        <a class="footer-logo" href="index.html" aria-label="Roga Labs, página inicial"><img src="assets/img/logo-roga-branco.svg" alt="Roga Labs"></a>
       </div>
       <nav class="footer__nav" aria-label="Rodapé">
         <a href="quem-somos.html">Quem somos</a>
         <a href="index.html#servicos">Serviços</a>
-        <a href="index.html#ia">IA</a>
-        <a href="index.html#cases">Clientes</a>
-        <a href="index.html#insights">Blog</a>
-        <a href="index.html#carreiras">Carreiras</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="https://br.linkedin.com/company/roga-labs" target="_blank" rel="noopener">Carreiras ↗</a>
         <a href="politica-de-privacidade.html">Política de Privacidade</a>
       </nav>
       <nav class="footer__nav" aria-label="Redes">
@@ -219,6 +170,7 @@
         <a href="https://www.instagram.com/rogalabs" target="_blank" rel="noopener">Instagram ↗</a>
       </nav>
     </div>
+
     <div class="container footer__legal">
       <p>Roga Labs Desenvolvimento de Software Ltda · CNPJ 09.397.251/0001-26</p>
       <p>Rua José Maia Gomes, 258 · Jatiúca, Maceió/AL</p>
