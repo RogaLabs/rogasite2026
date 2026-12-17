@@ -14,7 +14,7 @@ assets/img/                 Logos, favicon e imagem de compartilhamento (og-imag
 
 ## Antes de publicar
 
-1. **Contato:** em `assets/js/main.js`, troque `CONFIG.email` e `CONFIG.whatsapp` pelos canais reais.
+1. **Contato:** confira os canais em `assets/js/main.js` e configure o envio conforme a seção de formulário.
 2. **Logos de clientes:** a faixa mostra TIM, Claro, Vivo, XP, BV (Votorantim), Gol, Central IT, Clinique, RE/MAX, Vivara, Run2biz, IMA Alagoas e Ecopar. Os logos de TIM, Claro, Vivo, XP, BV, Gol, Clinique, RE/MAX e Vivara vêm do Wikimedia Commons (carregados direto de upload.wikimedia.org); Central IT, Run2biz, IMA e Ecopar estão em `assets/img/clientes/` (versões coloridas, adaptadas para fundo claro). Para produção, baixe os SVGs para essa pasta e confirme a autorização de uso de cada marca.
 3. **Cases:** substitua os textos por cases reais (setor · desafio · o que fizemos · resultado com número).
 4. **Produtos:** atualize nomes, descrições e status.
@@ -28,13 +28,16 @@ assets/img/                 Logos, favicon e imagem de compartilhamento (og-imag
 
 Os pontos a revisar estão marcados com comentários `<!-- -->` no `index.html`.
 
-## Formulário
+## Formulário e publicação na Vercel
 
-Hoje o formulário abre o e-mail do visitante com a mensagem pronta. Para receber direto (sem depender do e-mail do visitante), aponte o `submit` em `main.js` para um serviço como Formspree, um endpoint próprio ou o CRM.
+Publique a raiz que contém index.html e api/contato.js, sem etapa de build. Para testar localmente use `vercel dev`. Abrir o HTML diretamente pelo navegador permite visualizar o site, mas não executa a função.
 
-## Publicação
+1. No Resend, verifique o domínio rogalabs.com e crie uma chave com permissão de envio.
+2. No projeto roga-site da Vercel, em Settings → Environment Variables, cadastre RESEND_API_KEY em Production e nos ambientes onde pretende testar. Mantenha a chave exclusivamente no servidor.
+3. O remetente padrão é site@rogalabs.com. Para usar outro remetente de domínio verificado, defina CONTACT_FROM na Vercel.
+4. Faça um novo deploy e confirme o recebimento de uma mensagem de teste em contato@rogalabs.com. A confirmação na página indica que o Resend aceitou o pedido. Use Reply-To para responder ao visitante.
 
-Por ser estático, publica em qualquer hospedagem: Render (Static Site), Netlify, Vercel, Cloudflare Pages ou GitHub Pages. Publish directory: raiz do projeto, sem comando de build.
+O destino é fixo em api/contato.js. O endereço em assets/js/main.js serve para o link de contato direto. O formulário envia nome, e-mail, empresa opcional, assunto e mensagem ao Resend para entrega.
 
 ## Paleta
 

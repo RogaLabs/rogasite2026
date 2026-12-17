@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projetos de software e design · Roga Labs</title>
 <meta name="description" content="Explore os projetos de aplicativos, plataformas web e design de produto da Roga Labs.">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#f5f5f7">
 <link rel="icon" href="assets/img/favicon.png">
 <link rel="stylesheet" href="assets/css/styles.css"><link rel="stylesheet" href="motion.css">
 <link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="projects.css">
@@ -12,7 +12,7 @@
 <script src="contact.js" defer></script>
 </head>
 
-<body>
+<body class="portfolio-page">
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
   <!-- ========== HEADER ========== -->
@@ -33,23 +33,57 @@
     </div>
   </header>
 
-  <main id="conteudo" class="container catalog">
-<a class="back-home" href="index.html#cases">← Voltar aos destaques</a>
-<h1>Todos os projetos.</h1>
-<div class="filter-bar"><div class="case-filters" role="group" aria-label="Filtrar por especialidade">
-<button data-filter="all" aria-pressed="true">Todos</button>
-<button data-filter="app" aria-pressed="false">Aplicativos</button>
-<button data-filter="web" aria-pressed="false">Plataformas web</button>
-<button data-filter="design" aria-pressed="false">Design de produto</button>
-</div><span role="status" class="case-count"></span></div>
-<div class="case-list"></div>
-<div class="all-link"><a class="btn btn--primary" href="index.html#contato">Fale com a gente ↗</a></div>
-<dialog class="case-dialog" aria-labelledby="caseTitle">
-<button id="closeCase" type="button" aria-label="Fechar projeto">×</button>
-<div class="caseGrid"><div class="detail-art"><img alt=""></div>
-<article><small></small><h2 id="caseTitle"></h2><div class="case-tags"></div>
-<h3>Desafio</h3><p></p><h3>Entrega</h3><p></p>
-<a href="index.html#contato">Conversar sobre meu projeto ↗</a></article></div></dialog></main><footer class="footer">
+  <main id="conteudo">
+    <section class="container catalog" aria-labelledby="catalog-title">
+      <h1 id="catalog-title">Projetos<span>.</span></h1>
+      <div class="filter-bar">
+        <div class="case-filters" role="group" aria-label="Filtrar por especialidade">
+          <button data-filter="all">Todos</button>
+          <button data-filter="app">Aplicativos</button>
+          <button data-filter="web">Plataformas web</button>
+          <button data-filter="design">Design de produto</button>
+        </div>
+        <div class="view-options">
+          <span role="status" class="case-count"></span>
+          <div role="group" aria-label="Visualização">
+            <button data-view="grade" aria-label="Ver em grade" title="Grade"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zM12 12h6v6h-6z"/></svg></button>
+            <button data-view="lista" aria-label="Ver em lista" title="Lista"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 4h18M1 10h18M1 16h18"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="case-list"></div>
+    </section>
+    <article class="container story" hidden aria-labelledby="client-title">
+      <nav class="story-nav" aria-label="Navegar entre projetos">
+        <a class="back-home" href="projetos.html">← Todos os projetos</a>
+        <span class="story-position"></span>
+        <a class="prev-story" aria-label="Projeto anterior">←</a>
+        <a class="next-story" aria-label="Próximo projeto">→</a>
+      </nav>
+      <div class="story-opening">
+        <div>
+          <small id="client-title"></small>
+          <h1></h1>
+          <p class="case-tags"></p>
+        </div>
+        <button class="detail-art" aria-label="Ampliar imagem do projeto" aria-haspopup="dialog"></button>
+      </div>
+      <div class="story-body">
+        <section><h2>O desafio</h2><p></p></section>
+        <section><h2>O que entregamos</h2><p></p></section>
+      </div>
+      <a class="next-feature"><span>Próximo projeto</span><strong></strong><span aria-hidden="true">→</span></a>
+      <dialog class="project-zoom" aria-label="Imagem ampliada do projeto">
+        <button aria-label="Fechar imagem" autofocus>×</button>
+        <img alt="">
+      </dialog>
+    </article>
+    <section class="talk"><div class="container talk-copy">
+      <h2>Vamos conversar<span>?</span></h2>
+      <a href="index.html#contato" class="btn btn--primary">Fale com a gente ↗</a>
+    </div></section>
+  </main>
+  <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
         <p lang="en">Ambition,<br>engineered<span>.</span></p>

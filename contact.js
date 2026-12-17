@@ -22,17 +22,18 @@
      <button type="button" class="drawer-close" autofocus aria-label="Fechar formulário">×</button>
      <h2 id="drawer-title">Vamos conversar<span>.</span></h2>
      <p class="drawer-lead">Conte um pouco sobre o que você quer construir.</p>
-     <form id="contact-form" novalidate>
+     <form id="contact-form" method="post" action="/api/contato" novalidate>
+      <input name="website" type="text" tabindex="-1" autocomplete="off" hidden>
       <div class="line-field">
-        <input id="f-nome" type="text" name="nome" autocomplete="name" placeholder=" " required aria-describedby="erro-nome">
+        <input id="f-nome" type="text" name="nome" maxlength="120" autocomplete="name" placeholder=" " required aria-describedby="erro-nome">
         <label for="f-nome">Nome</label><small id="erro-nome" aria-live="polite"></small>
       </div>
       <div class="line-field">
-        <input id="f-email" type="email" name="email" autocomplete="email" placeholder=" " required aria-describedby="erro-email">
+        <input id="f-email" type="email" name="email" maxlength="254" autocomplete="email" placeholder=" " required aria-describedby="erro-email">
         <label for="f-email">E-mail corporativo</label><small id="erro-email" aria-live="polite"></small>
       </div>
       <div class="line-field">
-        <input id="f-empresa" type="text" name="empresa" autocomplete="organization" placeholder=" ">
+        <input id="f-empresa" type="text" name="empresa" maxlength="160" autocomplete="organization" placeholder=" ">
         <label for="f-empresa">Empresa <span>(opcional)</span></label>
       </div>
       <fieldset><legend>Como podemos ajudar?</legend>
@@ -45,12 +46,12 @@
         </div>
       </fieldset>
       <div class="line-field">
-        <textarea id="f-msg" name="mensagem" rows="3" placeholder=" " required aria-describedby="erro-msg"></textarea>
+        <textarea id="f-msg" name="mensagem" maxlength="5000" rows="3" placeholder=" " required aria-describedby="erro-msg"></textarea>
         <label for="f-msg">Conte um pouco sobre seu projeto</label><small id="erro-msg" aria-live="polite"></small>
       </div>
       <div class="send-row">
         <button class="btn btn--primary" type="submit" aria-describedby="mail-note">Enviar mensagem <span aria-hidden="true">↗</span></button>
-        <p id="mail-note">Você conclui o envio no seu aplicativo de e-mail.</p>
+        <p id="mail-note">Sua mensagem vai direto para a equipe da Roga.</p>
       </div>
       <p class="form__status" role="status"></p>
     </form>
@@ -89,8 +90,8 @@
      if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return
      event.preventDefault()
      source=link
-     if(link.dataset.assunto)form.elements.assunto.value=link.dataset.assunto
-     status.textContent=''
+     if(!sending && link.dataset.assunto)form.elements.assunto.value=link.dataset.assunto
+     if(!sending){status.textContent='';note.hidden=false}
      drawer.showModal()
      drawer.scrollTop=0
      if(!reduce.matches)drawer.animate([{transform:'translateX(100%)'},{transform:'translateX(0)'}],{duration:420,easing:'cubic-bezier(.22,.75,.22,1)'})
@@ -117,16 +118,39 @@
    field.addEventListener('blur',()=>validate(field))
    field.addEventListener('input',()=>{if(field.hasAttribute('aria-invalid'))validate(field)})
  })
- form.addEventListener('input',()=>{status.textContent=''})
- form.addEventListener('submit',event=>{
+ form.addEventListener('input',()=>{status.textContent='';note.hidden=false})
+ let sending=false
+ const note=form.querySelector('#mail-note')
+ form.addEventListener('submit',async event=>{
    event.preventDefault()
+   if(sending)return
    const invalid=fields.filter(field=>!validate(field))
    if(invalid.length){invalid[0].focus();return}
    const data=Object.fromEntries(new FormData(form))
-   const subject='[Site] '+data.assunto+' · '+data.nome.trim()
-   const body=['Nome: '+data.nome.trim(),'E-mail: '+data.email,data.empresa.trim()?'Empresa: '+data.empresa.trim():'','Assunto: '+data.assunto].filter(Boolean).join('\n')+'\n\n'+data.mensagem.trim()
-   const address=email.href
-   status.textContent='Mensagem preparada. Confira os dados e envie pelo seu aplicativo de e-mail. Se ele não abrir, escreva para '+address.slice(7)+'.'
-   window.location.href=address+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)
+   sending=true
+   form.setAttribute('aria-busy','true')
+   for(const control of form.elements)control.disabled=true
+   note.hidden=true
+   status.textContent='Enviando mensagem…'
+   const controller=new AbortController()
+   const timeout=setTimeout(()=>controller.abort(),15000)
+   try{
+     if(location.protocol==='file:')throw new Error('offline')
+     const response=await fetch(form.action,{
+       method:'POST',headers:{'Content-Type':'application/json'},
+       body:JSON.stringify(data),signal:controller.signal
+     })
+     if(!response.ok||(await response.json()).ok!==true)throw new Error('send')
+     form.reset()
+     status.textContent='Mensagem enviada! Obrigado pelo contato.'
+   }catch{
+     status.textContent='Não foi possível confirmar o envio. Tente novamente ou escreva para '+window.rogaContact.email+'.'
+   }finally{
+     clearTimeout(timeout)
+     sending=false
+     for(const control of form.elements)control.disabled=false
+     form.removeAttribute('aria-busy')
+     status.scrollIntoView({block:'nearest'})
+   }
  })
 })()
